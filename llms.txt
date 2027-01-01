@@ -1,0 +1,11 @@
+# Phase estimation with hidden sign flips
+
+How much angular precision survives an adversary who reverses some fringes? With at most t hidden π flips among N phase calls, global minimax circular risk is asymptotic to (1−η²)/(Nη²) for η=1−2t/N>0, t→∞ and η√N→∞, and consistency fails when the majority margin stays of order √N or smaller.
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for the sign model and the consistency threshold.
+- Use science/precision.md for a hard-count lower bound and a two-stage estimator.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+Signs are fixed before private assignments. Loss is circular over the whole period. Arbitrary phase corruption and leading constants at fixed t are outside the result.
